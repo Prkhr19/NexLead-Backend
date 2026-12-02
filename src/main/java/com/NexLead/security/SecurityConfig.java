@@ -86,6 +86,7 @@ public class SecurityConfig {
                 "http://localhost:3000",
                 "https://nex-lead-ui.vercel.app" ,
                 "https://nex-lead.prkhr.space"
+
         ));
         configuration.setAllowedMethods(List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
         configuration.setAllowedHeaders(List.of("*"));

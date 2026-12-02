@@ -19,6 +19,7 @@ public class CacheConfig {
                 .disableCachingNullValues();
         return RedisCacheManager.builder(connectionFactory)
                 .cacheDefaults(config)
+                .withCacheConfiguration("llmResponses", config.entryTtl(Duration.ofMinutes(10)))
                 .build();
     }
 
